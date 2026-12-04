@@ -172,7 +172,7 @@ This is the **single-Arduino version** of the robotic-car control assignment. A 
 
 ---
 
-**Course:** MCT423 – Input and Output Control  
+**Course:** MCT423 – Artificial Intelligence  
 **Simulation software:** Proteus  
 **Controller:** Arduino Uno  
 **Project:** Single-Arduino Robotic Car Movement Control
